@@ -1,0 +1,13 @@
+.env
+.env.local
+
+backend/bin/
+backend/tmp/
+*.test
+coverage.out
+
+node_modules/
+frontend/dist/
+
+.DS_Store
+.idea/
